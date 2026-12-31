@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Something is here for you</title>
+<meta name="claude:search" content="A New Year 2027 greeting page set on a snowy winter night. Tap the 3D gift box to lift its lid and reveal the wish with fireworks. An animated greeting card or surprise box.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg"></div><div id="sun"></div><div id="moon"></div><svg id="city" viewBox="0 0 400 220" preserveAspectRatio="xMidYMax meet" overflow="visible" aria-hidden="true">
+<path fill="#eef6ff" d="M-900 190Q-300 172 200 184T1300 186V260H-900z"/>
+<g class="place on">
+<path fill="#c99a6b" d="M130 185V70h140v115h-45v-60q-25-38-50 0v60zM140 70V52h120v18zM165 52V40h70v12z"/>
+<path stroke="#fff" stroke-width="5" d="M164 39h72M138 52h27M235 52h27M128 70h144"/>
+<text x="200" y="212">India Gate</text></g>
+<g class="place">
+<path fill="#a8553f" d="M175 190L190 20h20l15 170z"/>
+<path stroke="#fff" stroke-width="5" d="M187 20h26M183 60h34M180 100h40M176 140h48"/>
+<text x="200" y="212">Qutub Minar</text></g>
+<g class="place">
+<path fill="#f4f1f6" stroke="#7d8fb3" stroke-width="2" d="M200 60q45 60 0 125q-45-65 0-125zM155 90q55 30 45 95q-55-20-45-95zM245 90q-55 30-45 95q55-20 45-95zM110 135q65 0 90 50q-65 8-90-50zM290 135q-65 0-90 50q65 8 90-50z"/>
+<text x="200" y="212">Lotus Temple</text></g>
+<g class="place">
+<path fill="#a63a32" d="M60 185v-70h90V75h30v25h40V75h30v40h90v70h-125v-40q-15-24-30 0v40z"/>
+<path fill="#fff" d="M150 75q15-30 30 0zM220 75q15-30 30 0z"/>
+<path stroke="#fff" stroke-width="5" stroke-dasharray="10 4" d="M60 115h90M250 115h90M180 100h40"/>
+<text x="200" y="212">Red Fort</text></g>
+</svg>
+<div class="fog"></div>
+<nav id="dots" aria-label="Background slides"></nav>
+<p id="top">“A new start begins with one brave step.”<span lang="ur" dir="rtl">ایک نئی شروعات ایک باہمت قدم سے ہوتی ہے۔</span><div id="count"></div></p>
+<main>
+  <h1 id="head">A New Year greeting</h1>
+  <div id="start">
+    <label for="name">Enter your name</label>
+    <input id="name" maxlength="30" autocomplete="given-name" autocapitalize="words">
+    <p id="error" role="alert"></p>
+    <button id="go">Continue</button>
+  </div>
+  <button id="gift" aria-label="Open your gift" hidden>
+    <span class="tilt">
+      <span class="part body">
+        <i class="f" style="transform:translateZ(70px)"></i><i class="f s" style="transform:rotateY(90deg) translateZ(70px)"></i>
+        <i class="f" style="transform:rotateY(180deg) translateZ(70px)"></i><i class="f s" style="transform:rotateY(-90deg) translateZ(70px)"></i>
+        <i class="f s" style="transform:rotateX(-90deg) translateZ(70px)"></i>
+      </span>
+      <span class="part lid">
+        <i class="f" style="transform:translateZ(77px)"></i><i class="f s" style="transform:rotateY(90deg) translateZ(77px)"></i>
+        <i class="f" style="transform:rotateY(180deg) translateZ(77px)"></i><i class="f s" style="transform:rotateY(-90deg) translateZ(77px)"></i>
+        <i class="f t"></i><span class="bow"><i></i><i></i></span>
+      </span>
+    </span>
+  </button>
+  <button id="tag" hidden>Something is here for you</button>
+  <section id="card" aria-live="polite">
+    <h2 id="wish">Happy New Year 2027</h2>
+    <p>Wishing you a year of good health, meaningful progress and well-earned success. May every goal you set bring you closer to the future you envision.</p>
+    <blockquote id="quote"></blockquote>
+    <button id="again">Close for a new quote</button>
+  </section>
+</main>
+<canvas id="c"></canvas>
+<button id="music">Play music</button>
+<script src="script.js"></script>
+</body>
+</html>
+
